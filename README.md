@@ -1,5 +1,5 @@
 # SoundCollection
-A Unity C# script to make managing/playing audio clips from a group quick &amp; easy,
+Unity C# scripts to make managing/playing audio clips from a group quick &amp; easy,
 
 To use, first create a Sound Collection asset.  
 <img width="847" height="385" alt="image" src="https://github.com/user-attachments/assets/1311e2ca-b048-4f08-ac53-b3f41e33ee56" />
